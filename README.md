@@ -12,7 +12,7 @@ You need: **Node.js (LTS)**, **Git**, and the **Expo Go** app on your phone (Pla
 Phone and laptop must be on the **same Wi-Fi** (or use your phone hotspot).
 
 ```bash
-git clone <REPO_URL>
+git clone https://github.com/B-got-banned/bibly.git
 cd bibly
 npm install
 npx expo start
@@ -66,18 +66,3 @@ There's no server. Verses/needs are in `src/data/`, and anything the user does (
 reflections, notification times, dark mode) is saved on the phone with AsyncStorage via `src/services/`.
 Daily reminders are scheduled locally with `expo-notifications`. If we have time, `AuthContext` can be
 swapped for Firebase Auth without touching any screen.
-
-## 4. Setting up this repo from scratch (lead only)
-
-```bash
-npx create-expo-app@latest bibly --template blank
-cd bibly
-# copy App.js, src/, docs/, README.md, TEAM.md, .gitignore from the skeleton over the new project
-npx expo install @react-navigation/native @react-navigation/native-stack @react-navigation/bottom-tabs \
-  react-native-screens react-native-safe-area-context @react-native-async-storage/async-storage \
-  expo-notifications expo-font expo-status-bar @expo-google-fonts/playfair-display \
-  @expo-google-fonts/eb-garamond @expo-google-fonts/manrope
-git init && git add . && git commit -m "skeleton" && git branch -M main
-git remote add origin <REPO_URL> && git push -u origin main
-```
-(`@expo/vector-icons` already ships with Expo.) In `app.json`, set `"name": "Bibly"` and `"slug": "bibly"`.

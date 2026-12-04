@@ -4,7 +4,6 @@ import { useAuth } from '../context/AuthContext';
 import SignInScreen from '../screens/SignInScreen';
 import MainTabs from './MainTabs';
 
-// ⚠️ LEAD ONLY. Logged out -> SignIn. Logged in -> the 3 tabs.
 const Stack = createNativeStackNavigator();
 
 export default function RootNavigator() {

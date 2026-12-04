@@ -13,11 +13,6 @@ import SettingsScreen from '../screens/SettingsScreen';
 import NotificationsScreen from '../screens/NotificationsScreen';
 import SavedReflectionsScreen from '../screens/SavedReflectionsScreen';
 
-// ⚠️ LEAD ONLY. Route names (use these in navigation.navigate(...)):
-//   Home tab:     'HomeMain', 'Reflect'  (params: { verseId })
-//   Needs tab:    'NeedsMain', 'NeedDetail' (params: { needId }), 'Reflect'
-//   Settings tab: 'SettingsMain', 'Notifications', 'SavedReflections'
-
 const Tab = createBottomTabNavigator();
 const opts = { headerShown: false };
 
