@@ -1,5 +1,7 @@
-// OWNER: Daniel. This file IS our "database". Add as many verses as you can (aim 20+).
-// Each verse: { id, text, reference, needs: [need ids from needs.js], reflection: [paragraphs], translation? }
+// OWNER: Daniel
+// BIBLY VERSE DATABASE
+// Contains 29 Bible verses with reflections and category matching.
+
 export const VERSES = [
   {
     id: 'psalm-46-10',
@@ -7,31 +9,31 @@ export const VERSES = [
     reference: 'Psalm 46:10',
     needs: ['faith', 'anxiety'],
     reflection: [
-      'In a world that demands constant movement, "being still" is a radical act of faith. This promise isn\'t just about silence; it\'s about a deep, internal surrender. It invites us to pause our striving and recognize the sovereign presence of the Divine in every moment.',
-      'When we stop trying to control every outcome, we create space for God to move. To "know" in this context is to experience an intimate assurance that transcends intellectual understanding. It is the peace that guards our hearts even when the storms around us haven\'t yet ceased.',
-      'Today, find five minutes to physically sit in silence. Let your breath slow down. As thoughts of worry arise, gently repeat the words: "Be still."',
+      'In a busy world, being still reminds us to trust God instead of trying to control everything.',
+      'God invites us to experience His presence and find peace even when life is difficult.',
+      'Spend five minutes in quiet prayer today and remind yourself to trust God.'
     ],
   },
   {
     id: 'john-14-27',
     text: 'Peace I leave with you; my peace I give you.',
     reference: 'John 14:27',
-    needs: ['anxiety', 'hope'],
+    needs: ['anxiety', 'hope', 'peace'],
     reflection: [
-      'Jesus offers a peace unlike the fragile calm that depends on circumstances going well. His peace is a gift—steady, personal, and rooted in his presence even when life feels uncertain.',
-      'You may not be able to solve every problem today, but you can receive Christ’s peace in the midst of it. Let this promise remind you that anxiety does not have the final word and hope remains.',
-      'Take a slow breath and release one worry into God’s care. Then name one sign of hope you can hold onto today.',
+      'Jesus offers a peace that does not depend on everything going perfectly.',
+      'His peace can remain with us even when life feels uncertain.',
+      'Take a moment to pray and ask God to fill your heart with peace.'
     ],
   },
   {
     id: 'phil-4-6',
     text: 'Do not be anxious about anything, but in everything, by prayer and petition, with thanksgiving, present your requests to God.',
     reference: 'Philippians 4:6',
-    needs: ['anxiety'],
+    needs: ['anxiety', 'gratitude'],
     reflection: [
-      'Paul does not deny the reality of worry or imply that every concern is trivial. Instead, he offers a loving alternative: bring every burden to God through prayer, trusting that nothing is too small or too heavy to place before him.',
-      'Prayer is both a surrender and an offering. As you name your needs honestly, ask God to shape your heart with thanksgiving, remembering the ways he has carried you before. Gratitude does not ignore present pain; it makes room for hope within it.',
-      'Take one concern, write it down, and turn it into a simple prayer. Then pause and release it to God, entrusting the outcome to his care while taking the next faithful step.',
+      'God invites us to bring every concern to Him through prayer.',
+      'Prayer helps us remember that we are not carrying our problems alone.',
+      'Turn one worry into a prayer and thank God for His continued care.'
     ],
   },
   {
@@ -40,31 +42,31 @@ export const VERSES = [
     reference: 'Isaiah 41:10',
     needs: ['strength', 'faith'],
     reflection: [
-      'These words were spoken to people facing uncertainty, not to promise a life without difficulty, but to assure them that God would be with them. When fear feels overwhelming, this promise invites you to remember that you do not have to face the moment alone.',
-      'God’s strength may come as courage for one more step, help from someone you trust, or the patience to keep going. You can acknowledge what feels hard while still leaning on the promise of God’s presence.',
-      'Name one situation that is weighing on you. Take a moment to ask God for strength and help, then consider one small next step you can take today.',
+      'God promises His presence to those who trust Him.',
+      'His strength helps us face challenges one step at a time.',
+      'Ask God for strength in one area where you need help today.'
     ],
   },
   {
     id: 'joshua-1-9',
     text: 'Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.',
     reference: 'Joshua 1:9',
-    needs: ['strength'],
+    needs: ['strength', 'faith'],
     reflection: [
-      'Courage is not the absence of fear, but the choice to trust God while fear is still present. Joshua needed this reminder as he prepared to lead a people through an uncertain future, and the same assurance can steady you when a new responsibility or challenge feels overwhelming.',
-      'God’s promise was not merely that Joshua would succeed on his own. It was that the Lord would remain with him wherever he went. His strength becomes a daily provision—enough for the next conversation, decision, or act of obedience.',
-      'Today, ask God for courage for one specific situation. Do not wait to feel completely fearless; take the smallest faithful step, knowing that you do not go alone.',
+      'Courage means trusting God even when we feel uncertain.',
+      'God promises to remain with us through new responsibilities and challenges.',
+      'Take one positive step today, trusting that God is with you.'
     ],
   },
   {
     id: 'romans-15-13',
     text: 'May the God of hope fill you with all joy and peace as you trust in him, so that you may overflow with hope.',
     reference: 'Romans 15:13',
-    needs: ['hope'],
+    needs: ['hope', 'peace'],
     reflection: [
-      'God is described here as the source of hope, not simply the giver of a positive outlook. Real hope is grounded in who he is and rests in the truth that he is able to work within circumstances we cannot fully understand.',
-      'As trust grows, God fills our lives with a joy and peace that can coexist with difficult emotions. They do not erase grief or uncertainty; they provide a deeper foundation beneath them. Overflowing hope means that this peace becomes something we can share with others.',
-      'Consider where your hope feels depleted today. Spend a moment remembering one faithful thing God has done, ask him to fill you anew, and look for a simple way to encourage someone else.',
+      'God is the source of genuine hope and lasting encouragement.',
+      'Trusting Him helps us experience joy and peace even during difficult seasons.',
+      'Remember one blessing in your life and thank God for it today.'
     ],
   },
   {
@@ -73,21 +75,21 @@ export const VERSES = [
     reference: 'Hebrews 11:1',
     needs: ['faith', 'hope'],
     reflection: [
-      'Faith reaches beyond what is visible and gives substance to the hopes that God places within us. It is not pretending that everything is certain; it is choosing to trust the character of God when the outcome is not yet clear.',
-      'Biblical faith is active and lived over time. It looks like obedience in uncertainty, patience when answers are delayed, and willingness to take the next faithful step even when we cannot see the whole path.',
-      'Name one hope you are holding before God. Thank him for his faithfulness in the past, then commit to one small act of trust today rather than carrying the burden of seeing every outcome in advance.',
+      'Faith means trusting God even when we cannot see the outcome.',
+      'It encourages us to remain confident in His promises.',
+      'Choose one situation today where you can demonstrate trust in God.'
     ],
   },
   {
     id: 'john-3-16',
     text: 'For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.',
     reference: 'John 3:16',
-    needs: ['hope'],
+    needs: ['hope', 'faith'],
     reflection: [
-      'This verse begins with God’s love rather than human performance. The good news is not that we earn a place in God’s family, but that he willingly moved toward a world in need through the gift of his Son.',
-      'God’s love is both personal and wide enough for everyone. To believe in Jesus means to receive his grace, entrust ourselves to him, and allow that hope to shape how we understand life and the future.',
-      'Take a quiet moment to receive the promise of this verse as personal: you are deeply loved. Ask God to help you live today with gratitude and renewed confidence in the eternal life he offers.',
-    ]
+      'God demonstrated His incredible love through the gift of Jesus Christ.',
+      'His love is available to everyone who believes in Him.',
+      'Remember that you are loved by God and allow that love to guide your actions.'
+    ],
   },
   {
     id: 'psalm-23-1',
@@ -96,9 +98,9 @@ export const VERSES = [
     reference: 'Psalm 23:1',
     needs: ['faith', 'hope'],
     reflection: [
-      'The shepherd image is one of attentive care: a shepherd leads, protects, and stays near. It does not mean every day will feel easy; it offers a picture of being guided through both calm and difficult seasons.',
-      'When you are unsure what you need, pause and name it plainly. Trust can include asking God for direction and receiving practical care from people around you.',
-      'Think of one area where you feel uncertain today. Ask for guidance, then choose one small step you can take with the support available to you.',
+      'God is our shepherd who guides, protects and provides for us.',
+      'We can trust Him even when the road ahead is uncertain.',
+      'Ask God to guide your decisions and direct your steps today.'
     ],
   },
   {
@@ -106,11 +108,11 @@ export const VERSES = [
     translation: 'KJV',
     text: 'The Lord is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.',
     reference: 'Psalm 34:18',
-    needs: ['anxiety', 'hope'],
+    needs: ['anxiety', 'hope', 'healing'],
     reflection: [
-      'This verse speaks of God drawing near to people in deep pain. It does not ask you to hide grief or recover on a schedule; it offers companionship in the middle of sorrow.',
-      'You can bring your hurt honestly to God, even when you do not have the right words. Letting a trusted person sit with you can also be one way of receiving care.',
-      'If today feels heavy, name what hurts and take one gentle next step, such as resting, praying, or reaching out to someone safe.',
+      'God draws near to those who are experiencing pain and sorrow.',
+      'We can honestly bring our struggles before Him without fear.',
+      'Spend time in prayer and seek encouragement from someone you trust.'
     ],
   },
   {
@@ -120,9 +122,9 @@ export const VERSES = [
     reference: 'Psalm 55:22',
     needs: ['anxiety', 'faith'],
     reflection: [
-      'The invitation is to bring what weighs on you to God rather than carrying it alone. Trust does not require pretending the burden is small or refusing practical help.',
-      'Some problems need patient action as well as prayer. Ask for wisdom about what is yours to do, and allow God and trusted people to support you with what is too much to hold by yourself.',
-      'Name one burden you are carrying. Offer it in a simple prayer, then identify one helpful action or person you can turn to today.',
+      'God invites us to bring our burdens to Him instead of carrying them alone.',
+      'Trusting God gives us strength to face difficult situations.',
+      'Tell God about one burden you are carrying and ask Him for help.'
     ],
   },
   {
@@ -132,9 +134,9 @@ export const VERSES = [
     reference: 'Psalm 121:1-2',
     needs: ['strength', 'faith'],
     reflection: [
-      'The psalmist looks beyond the immediate trouble and remembers where help comes from. This is not a denial of difficulty; it is a way of finding a wider perspective within it.',
-      'Help may come through prayer, a wise friend, a professional, or a practical resource. Receiving support is not a failure of faith.',
-      'Look up from one worry for a moment and remember a source of help you can reach today. Take the next step knowing you do not have to take it alone.',
+      'Our help comes from God, the Creator of heaven and earth.',
+      'When we feel weak, we can remember that His power is greater than our difficulties.',
+      'Look to God for guidance and take one positive step today.'
     ],
   },
   {
@@ -144,9 +146,9 @@ export const VERSES = [
     reference: 'Isaiah 40:31',
     needs: ['strength', 'hope'],
     reflection: [
-      'Waiting in this promise is an active trust, not a demand to have endless energy. Renewal can mean receiving enough strength for the next part of the journey, including the wisdom to rest.',
-      'Some days call for a bold step, and other days call for simply continuing at a slower pace. Both can be faithful ways forward.',
-      'Notice what your body and heart need today. Ask God for renewed strength, and choose a pace that lets you keep going without ignoring your limits.',
+      'Waiting on God teaches us patience and dependence on His strength.',
+      'God can renew our courage when we feel tired or discouraged.',
+      'Ask God for strength to continue through whatever you are facing.'
     ],
   },
   {
@@ -154,11 +156,11 @@ export const VERSES = [
     translation: 'KJV',
     text: "It is of the Lord's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.",
     reference: 'Lamentations 3:22-23',
-    needs: ['hope', 'faith'],
+    needs: ['hope', 'faith', 'gratitude'],
     reflection: [
-      'These words were written amid suffering, which makes their hope especially honest. They do not say that pain has disappeared; they point to compassion that remains present within it.',
-      'A new morning does not erase yesterday, but it can bring another opportunity to receive care and begin again. You do not have to solve everything at once.',
-      'Name one small mercy you noticed recently. Let it be enough for this moment, and ask for strength for the next step rather than the whole road.',
+      'God’s mercy is renewed every morning, reminding us that His love never fails.',
+      'Every new day gives us another opportunity to experience His goodness.',
+      'Identify one thing you are grateful for today and thank God.'
     ],
   },
   {
@@ -166,11 +168,11 @@ export const VERSES = [
     translation: 'KJV',
     text: 'Come unto me, all ye that labour and are heavy laden, and I will give you rest.',
     reference: 'Matthew 11:28',
-    needs: ['anxiety', 'strength'],
+    needs: ['anxiety', 'strength', 'peace'],
     reflection: [
-      'Jesus speaks this invitation to people who are tired and carrying too much. Rest is not something you must earn by finishing every task first.',
-      'Rest can include prayer, sleep, setting a boundary, or asking someone else to help. Caring for your limits can be part of faithful living.',
-      'Ask yourself what kind of rest you need today. Make room for one small pause, and let yourself receive it without guilt.',
+      'Jesus invites everyone who is tired and burdened to come to Him.',
+      'God understands our struggles and offers rest for our souls.',
+      'Take a moment to rest, pray and place your worries in God’s hands.'
     ],
   },
   {
@@ -180,9 +182,9 @@ export const VERSES = [
     reference: 'Romans 8:28',
     needs: ['hope', 'faith'],
     reflection: [
-      'This promise does not call painful things good or ask you to understand why they happened. It offers hope that suffering is not beyond God\'s ability to meet, redeem, and work through.',
-      'You may not see the whole story from where you stand today. It is enough to be honest about what hurts and take the next wise step in front of you.',
-      'Bring one unresolved situation to God. Ask for help to notice where goodness or support may be growing, without forcing yourself to have all the answers now.',
+      'God can bring good even out of situations we do not understand.',
+      'We may not understand every experience, but we can continue trusting His purpose.',
+      'Ask God to help you remain hopeful through every season of life.'
     ],
   },
   {
@@ -192,9 +194,9 @@ export const VERSES = [
     reference: '2 Corinthians 12:9',
     needs: ['strength', 'faith'],
     reflection: [
-      'Paul describes grace meeting him in weakness, not weakness being something he had to hide. This verse makes room to admit that you need help.',
-      'Strength may look less like doing everything alone and more like receiving support, asking for wisdom, or continuing gently through a hard season.',
-      'Where are you demanding more of yourself than you can give? Ask for grace there, and consider one person you could let support you.',
+      'God’s grace is sufficient even when we feel weak.',
+      'We do not have to depend entirely on our own strength because God is always ready to help.',
+      'Ask God to give you grace and strength for the challenges ahead.'
     ],
   },
   {
@@ -204,9 +206,9 @@ export const VERSES = [
     reference: 'Philippians 4:13',
     needs: ['strength', 'faith'],
     reflection: [
-      'Paul wrote these words while describing how he had learned to endure both abundance and need. They are not a promise that every goal will happen, but a reminder that Christ can sustain us through changing circumstances.',
-      'You do not have to prove your strength by doing everything. Sometimes relying on Christ means accepting limits and asking for help.',
-      'Think about the challenge immediately in front of you. Ask for strength for that step, rather than expecting yourself to solve everything at once.',
+      'Christ gives us strength to face different circumstances in life.',
+      'Our confidence should come from depending on Him rather than relying only on ourselves.',
+      'Ask Christ for strength as you face your responsibilities today.'
     ],
   },
   {
@@ -216,9 +218,9 @@ export const VERSES = [
     reference: '1 Peter 5:7',
     needs: ['anxiety', 'hope'],
     reflection: [
-      'The verse gives a reason to bring your worries to God: you are cared for. You do not need to make your concerns sound more spiritual or less serious before you pray.',
-      'Casting a worry on God may be something you do more than once. When it returns, you can name it again and seek practical support where you need it.',
-      'Choose one care that is occupying your thoughts. Tell God about it plainly, then take a slow breath and consider what support would help today.',
+      'God cares about every detail of our lives.',
+      'We can bring our worries to Him because His love is constant.',
+      'Share your concerns with God in prayer and trust His care.'
     ],
   },
   {
@@ -226,11 +228,11 @@ export const VERSES = [
     translation: 'KJV',
     text: 'The Lord is my light and my salvation; whom shall I fear? the Lord is the strength of my life; of whom shall I be afraid?',
     reference: 'Psalm 27:1',
-    needs: ['anxiety', 'faith'],
+    needs: ['anxiety', 'faith', 'strength'],
     reflection: [
-      'The psalmist names fear and answers it by remembering who God is. Courage here is not pretending that nothing is frightening; it is choosing where to turn while fear is present.',
-      'When the way ahead feels unclear, you may only see enough for one step. Ask for light for that step, and let someone you trust walk alongside you if you need support.',
-      'Name one fear without judging yourself for having it. Ask God for courage and clarity for what is directly in front of you today.',
+      'God is our light when life feels uncertain and our strength when challenges arise.',
+      'Remembering His presence helps us approach difficulties with courage.',
+      'Ask God to guide you and give you courage today.'
     ],
   },
   {
@@ -238,19 +240,136 @@ export const VERSES = [
     translation: 'KJV',
     text: 'And the Lord, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.',
     reference: 'Deuteronomy 31:8',
-    needs: ['strength', 'faith'],
+    needs: ['strength', 'faith', 'hope'],
     reflection: [
-      'These words were spoken to someone facing a major transition. They offer reassurance of God\'s presence, not a guarantee that every change will feel easy.',
-      'You can move into an uncertain season one decision at a time. It is okay to seek advice, prepare carefully, and lean on people who care about you.',
-      'Think of one change or challenge ahead. Ask for steadiness for the next step, and remember that you are not required to see the entire path today.',
+      'God goes before us and promises never to abandon those who trust Him.',
+      'We can face new experiences knowing that His presence remains with us.',
+      'Pray for guidance as you take your next step.'
+    ],
+  },
+
+  // PEACE VERSES
+
+  {
+    id: 'john-16-33',
+    translation: 'KJV',
+    text: 'These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.',
+    reference: 'John 16:33',
+    needs: ['peace', 'hope'],
+    reflection: [
+      'Jesus reminds us that peace does not mean living without problems.',
+      'His presence gives us comfort even when life becomes difficult.',
+      'Pray about a situation disturbing your peace and remember that Christ has overcome the world.'
+    ],
+  },
+  {
+    id: 'colossians-3-15',
+    translation: 'KJV',
+    text: 'And let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.',
+    reference: 'Colossians 3:15',
+    needs: ['peace', 'gratitude'],
+    reflection: [
+      'God invites us to allow His peace to guide our thoughts and relationships.',
+      'A peaceful heart makes room for kindness, forgiveness and understanding.',
+      'Make a conscious effort to respond peacefully to others today.'
+    ],
+  },
+
+  // GRATITUDE VERSES
+
+  {
+    id: 'psalm-107-1',
+    translation: 'KJV',
+    text: 'O give thanks unto the LORD, for he is good: for his mercy endureth for ever.',
+    reference: 'Psalm 107:1',
+    needs: ['gratitude', 'hope'],
+    reflection: [
+      'Gratitude begins when we recognise the goodness of God in our lives.',
+      'Remembering His blessings helps us develop a thankful heart.',
+      'Write down three things you are grateful for today and thank God.'
+    ],
+  },
+  {
+    id: '1-thessalonians-5-18',
+    translation: 'KJV',
+    text: 'In every thing give thanks: for this is the will of God in Christ Jesus concerning you.',
+    reference: '1 Thessalonians 5:18',
+    needs: ['gratitude', 'faith'],
+    reflection: [
+      'This verse teaches us to maintain a thankful attitude through different seasons of life.',
+      'Gratitude helps us recognise the blessings that remain even during challenging moments.',
+      'Think of one blessing you experienced today and thank God for it.'
+    ],
+  },
+
+  // WISDOM VERSES
+
+  {
+    id: 'james-1-5',
+    translation: 'KJV',
+    text: 'If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.',
+    reference: 'James 1:5',
+    needs: ['wisdom', 'faith'],
+    reflection: [
+      'God invites us to ask Him for wisdom whenever we are uncertain about what to do.',
+      'Wisdom helps us make decisions that reflect truth, patience and understanding.',
+      'Before making an important decision, ask God for wisdom and guidance.'
+    ],
+  },
+  {
+    id: 'proverbs-3-5-6',
+    translation: 'KJV',
+    text: 'Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.',
+    reference: 'Proverbs 3:5-6',
+    needs: ['wisdom', 'faith'],
+    reflection: [
+      'Our understanding is limited, but God sees the bigger picture.',
+      'Trusting Him means allowing His guidance to influence our decisions.',
+      'Ask God to direct your choices and help you follow the right path.'
+    ],
+  },
+
+  // HEALING VERSES
+
+  {
+    id: 'jeremiah-17-14',
+    translation: 'KJV',
+    text: 'Heal me, O LORD, and I shall be healed; save me, and I shall be saved: for thou art my praise.',
+    reference: 'Jeremiah 17:14',
+    needs: ['healing', 'faith'],
+    reflection: [
+      'Jeremiah expresses confidence in God as the source of healing and restoration.',
+      'God understands our struggles and invites us to bring our needs before Him.',
+      'Pray for healing, strength and the support you need today.'
+    ],
+  },
+  {
+    id: 'psalm-147-3',
+    translation: 'KJV',
+    text: 'He healeth the broken in heart, and bindeth up their wounds.',
+    reference: 'Psalm 147:3',
+    needs: ['healing', 'hope'],
+    reflection: [
+      'God shows compassion towards people experiencing pain and sorrow.',
+      'Healing can take time, and God can provide comfort through His Word and the people around us.',
+      'Ask God for restoration and allow yourself to receive encouragement and support.'
     ],
   },
 ];
 
-export const getVerseById = (id) => VERSES.find((v) => v.id === id) ?? VERSES[0];
-export const getVersesByNeed = (needId) => VERSES.filter((v) => v.needs.includes(needId));
+// GET A VERSE USING ITS ID
 
-// Same verse all day, changes at midnight.
+export const getVerseById = (id) =>
+  VERSES.find((v) => v.id === id) ?? VERSES[0];
+
+// GET VERSES BASED ON A USER'S NEED
+
+export const getVersesByNeed = (needId) =>
+  VERSES.filter((v) => v.needs.includes(needId));
+
+// GET A DAILY VERSE
+// The verse changes each day at midnight.
+
 export function getDailyVerse(date = new Date()) {
   const start = new Date(date.getFullYear(), 0, 0);
   const dayOfYear = Math.floor((date - start) / 86400000);
