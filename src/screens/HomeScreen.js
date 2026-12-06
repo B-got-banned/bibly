@@ -21,11 +21,11 @@ export default function HomeScreen({ navigation }) {
 
   return (
     <Screen>
-      {/* Header: dark mode shows sparkle + "SPIRITUAL COMPANION", light mode shows menu + "SPIRITUAL" + profile */}
+      {/* Header: dark mode shows sparkle + "BIBLY", light mode shows menu + "SPIRITUAL" + profile */}
       {isDark ? (
         <View style={styles.header}>
           <Ionicons name="sparkles-outline" size={24} color={colors.muted} />
-          <Text style={[styles.headerTitle, { color: colors.muted }]}>SPIRITUAL COMPANION</Text>
+          <Text style={[styles.headerTitle, { color: colors.muted }]}>BIBLY</Text>
           <View style={{ width: 24 }} />
         </View>
       ) : (
@@ -33,7 +33,7 @@ export default function HomeScreen({ navigation }) {
           <TouchableOpacity onPress={openSettings}>
             <Ionicons name="menu-outline" size={28} color={colors.text} />
           </TouchableOpacity>
-          <Text style={[styles.headerTitle, { color: colors.text }]}>SPIRITUAL</Text>
+          <Text style={[styles.headerTitle, { color: colors.text }]}>BIBLY</Text>
           <TouchableOpacity onPress={openSettings}>
             <Ionicons name="person-circle-outline" size={28} color={colors.text} />
           </TouchableOpacity>
