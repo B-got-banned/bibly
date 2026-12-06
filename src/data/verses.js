@@ -1,8 +1,10 @@
 // OWNER: Daniel
 // BIBLY VERSE DATABASE
-// Contains 29 Bible verses with reflections and category matching.
+// Contains 57 Bible verses with reflections and category matching.
 
 export const VERSES = [
+  // FAITH, ANXIETY, HOPE AND STRENGTH VERSES
+
   {
     id: 'psalm-46-10',
     text: 'Be still, and know that I am God.',
@@ -274,6 +276,90 @@ export const VERSES = [
       'Make a conscious effort to respond peacefully to others today.'
     ],
   },
+  {
+    id: 'isaiah-26-3',
+    translation: 'KJV',
+    text: 'Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.',
+    reference: 'Isaiah 26:3',
+    needs: ['peace', 'faith'],
+    reflection: [
+      'God promises peace to those who keep their minds focused on Him.',
+      'Trusting God helps us remain calm even when life becomes uncertain.',
+      'Spend time focusing on Gods promises today.'
+    ],
+  },
+  {
+    id: 'psalm-29-11',
+    translation: 'KJV',
+    text: 'The LORD will give strength unto his people; the LORD will bless his people with peace.',
+    reference: 'Psalm 29:11',
+    needs: ['peace', 'strength'],
+    reflection: [
+      'God is able to give His people both strength and peace.',
+      'His peace reminds us that we are not facing life alone.',
+      'Ask God to strengthen your heart and give you peace.'
+    ],
+  },
+  {
+    id: 'proverbs-16-7',
+    translation: 'KJV',
+    text: 'When a mans ways please the LORD, he maketh even his enemies to be at peace with him.',
+    reference: 'Proverbs 16:7',
+    needs: ['peace', 'wisdom'],
+    reflection: [
+      'Living according to Gods principles can positively influence our relationships.',
+      'God teaches us to pursue peace through our actions.',
+      'Choose kindness and understanding in your relationships today.'
+    ],
+  },
+  {
+    id: 'psalm-4-8',
+    translation: 'KJV',
+    text: 'I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.',
+    reference: 'Psalm 4:8',
+    needs: ['peace', 'faith'],
+    reflection: [
+      'God provides comfort and reassurance even at the end of a difficult day.',
+      'We can rest knowing that God watches over us.',
+      'End your day with a prayer of trust and thanksgiving.'
+    ],
+  },
+  {
+    id: 'romans-12-18',
+    translation: 'KJV',
+    text: 'If it be possible, as much as lieth in you, live peaceably with all men.',
+    reference: 'Romans 12:18',
+    needs: ['peace', 'wisdom'],
+    reflection: [
+      'God encourages us to maintain peaceful relationships with others.',
+      'Peace sometimes requires patience, forgiveness and understanding.',
+      'Make an effort to settle disagreements peacefully.'
+    ],
+  },
+  {
+    id: 'psalm-119-165',
+    translation: 'KJV',
+    text: 'Great peace have they which love thy law: and nothing shall offend them.',
+    reference: 'Psalm 119:165',
+    needs: ['peace', 'faith'],
+    reflection: [
+      'Gods Word provides guidance and stability for our lives.',
+      'Following His teachings helps us develop a peaceful heart.',
+      'Read a portion of Scripture and reflect on its message today.'
+    ],
+  },
+  {
+    id: '2-thessalonians-3-16',
+    translation: 'KJV',
+    text: 'Now the Lord of peace himself give you peace always by all means. The Lord be with you all.',
+    reference: '2 Thessalonians 3:16',
+    needs: ['peace', 'hope'],
+    reflection: [
+      'God is the ultimate source of lasting peace.',
+      'His presence can comfort us in different circumstances.',
+      'Ask the Lord to guide your thoughts and actions with His peace.'
+    ],
+  },
 
   // GRATITUDE VERSES
 
@@ -299,6 +385,90 @@ export const VERSES = [
       'This verse teaches us to maintain a thankful attitude through different seasons of life.',
       'Gratitude helps us recognise the blessings that remain even during challenging moments.',
       'Think of one blessing you experienced today and thank God for it.'
+    ],
+  },
+  {
+    id: 'psalm-100-4',
+    translation: 'KJV',
+    text: 'Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.',
+    reference: 'Psalm 100:4',
+    needs: ['gratitude', 'faith'],
+    reflection: [
+      'Thanksgiving is an important part of our relationship with God.',
+      'A grateful heart recognises Gods goodness and faithfulness.',
+      'Begin your prayers today by thanking God for His blessings.'
+    ],
+  },
+  {
+    id: 'colossians-3-17',
+    translation: 'KJV',
+    text: 'And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him.',
+    reference: 'Colossians 3:17',
+    needs: ['gratitude', 'faith'],
+    reflection: [
+      'Our words and actions should reflect gratitude towards God.',
+      'We can honour God through the way we live every day.',
+      'Show gratitude through your words and actions today.'
+    ],
+  },
+  {
+    id: 'psalm-9-1',
+    translation: 'KJV',
+    text: 'I will praise thee, O LORD, with my whole heart; I will shew forth all thy marvellous works.',
+    reference: 'Psalm 9:1',
+    needs: ['gratitude', 'hope'],
+    reflection: [
+      'David teaches us to praise God sincerely and wholeheartedly.',
+      'Remembering Gods wonderful works strengthens our faith.',
+      'Think about something God has done for you and praise Him.'
+    ],
+  },
+  {
+    id: 'ephesians-5-20',
+    translation: 'KJV',
+    text: 'Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ.',
+    reference: 'Ephesians 5:20',
+    needs: ['gratitude', 'faith'],
+    reflection: [
+      'God encourages us to develop a consistent attitude of thanksgiving.',
+      'Gratitude helps us recognise His presence in everyday life.',
+      'Make thanksgiving a regular part of your daily prayers.'
+    ],
+  },
+  {
+    id: 'psalm-103-2',
+    translation: 'KJV',
+    text: 'Bless the LORD, O my soul, and forget not all his benefits.',
+    reference: 'Psalm 103:2',
+    needs: ['gratitude', 'hope'],
+    reflection: [
+      'We should never forget the goodness God has shown us.',
+      'Remembering His blessings encourages a thankful heart.',
+      'Take time to remember and appreciate Gods blessings.'
+    ],
+  },
+  {
+    id: '1-chronicles-16-34',
+    translation: 'KJV',
+    text: 'O give thanks unto the LORD; for he is good; for his mercy endureth for ever.',
+    reference: '1 Chronicles 16:34',
+    needs: ['gratitude', 'faith'],
+    reflection: [
+      'Gods goodness and mercy are reasons to remain thankful.',
+      'His love continues through every season of life.',
+      'Thank God for His mercy and faithfulness today.'
+    ],
+  },
+  {
+    id: 'psalm-118-24',
+    translation: 'KJV',
+    text: 'This is the day which the LORD hath made; we will rejoice and be glad in it.',
+    reference: 'Psalm 118:24',
+    needs: ['gratitude', 'hope'],
+    reflection: [
+      'Every new day is an opportunity to recognise Gods goodness.',
+      'Choosing gratitude helps us appreciate the present moment.',
+      'Find a reason to rejoice and thank God today.'
     ],
   },
 
@@ -328,6 +498,90 @@ export const VERSES = [
       'Ask God to direct your choices and help you follow the right path.'
     ],
   },
+  {
+    id: 'proverbs-2-6',
+    translation: 'KJV',
+    text: 'For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding.',
+    reference: 'Proverbs 2:6',
+    needs: ['wisdom', 'faith'],
+    reflection: [
+      'True wisdom comes from God.',
+      'His Word helps us develop knowledge and understanding.',
+      'Ask God to help you make wise decisions today.'
+    ],
+  },
+  {
+    id: 'proverbs-4-7',
+    translation: 'KJV',
+    text: 'Wisdom is the principal thing; therefore get wisdom: and with all thy getting get understanding.',
+    reference: 'Proverbs 4:7',
+    needs: ['wisdom', 'faith'],
+    reflection: [
+      'Wisdom is valuable because it helps us make good choices.',
+      'Understanding helps us apply knowledge correctly.',
+      'Make learning and wise decision-making a priority.'
+    ],
+  },
+  {
+    id: 'james-3-17',
+    translation: 'KJV',
+    text: 'But the wisdom that is from above is first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy.',
+    reference: 'James 3:17',
+    needs: ['wisdom', 'peace'],
+    reflection: [
+      'Godly wisdom produces good character and peaceful behaviour.',
+      'True wisdom involves kindness, mercy and fairness.',
+      'Allow wisdom to guide the way you treat others.'
+    ],
+  },
+  {
+    id: 'proverbs-19-20',
+    translation: 'KJV',
+    text: 'Hear counsel, and receive instruction, that thou mayest be wise in thy latter end.',
+    reference: 'Proverbs 19:20',
+    needs: ['wisdom'],
+    reflection: [
+      'Wisdom includes being willing to learn from others.',
+      'Good advice and correction can help us grow.',
+      'Listen carefully when someone gives you helpful advice.'
+    ],
+  },
+  {
+    id: 'proverbs-13-20',
+    translation: 'KJV',
+    text: 'He that walketh with wise men shall be wise: but a companion of fools shall be destroyed.',
+    reference: 'Proverbs 13:20',
+    needs: ['wisdom'],
+    reflection: [
+      'The people we spend time with can influence our decisions.',
+      'Surrounding ourselves with wise people encourages growth.',
+      'Build friendships with people who encourage positive choices.'
+    ],
+  },
+  {
+    id: 'ecclesiastes-7-12',
+    translation: 'KJV',
+    text: 'For wisdom is a defence, and money is a defence: but the excellency of knowledge is, that wisdom giveth life to them that have it.',
+    reference: 'Ecclesiastes 7:12',
+    needs: ['wisdom', 'faith'],
+    reflection: [
+      'Wisdom helps us approach challenges with understanding.',
+      'Knowledge becomes more valuable when applied wisely.',
+      'Think carefully before making important decisions.'
+    ],
+  },
+  {
+    id: 'proverbs-15-22',
+    translation: 'KJV',
+    text: 'Without counsel purposes are disappointed: but in the multitude of counsellors they are established.',
+    reference: 'Proverbs 15:22',
+    needs: ['wisdom'],
+    reflection: [
+      'Seeking good advice can help us make better plans.',
+      'Different perspectives can help us understand situations clearly.',
+      'Seek trustworthy advice before making a major decision.'
+    ],
+  },
 
   // HEALING VERSES
 
@@ -353,6 +607,90 @@ export const VERSES = [
       'God shows compassion towards people experiencing pain and sorrow.',
       'Healing can take time, and God can provide comfort through His Word and the people around us.',
       'Ask God for restoration and allow yourself to receive encouragement and support.'
+    ],
+  },
+  {
+    id: 'exodus-15-26',
+    translation: 'KJV',
+    text: 'For I am the LORD that healeth thee.',
+    reference: 'Exodus 15:26',
+    needs: ['healing', 'faith'],
+    reflection: [
+      'God reveals Himself as the source of healing.',
+      'We can bring our needs before Him in prayer.',
+      'Pray for healing and strength for yourself and others.'
+    ],
+  },
+  {
+    id: 'malachi-4-2',
+    translation: 'KJV',
+    text: 'But unto you that fear my name shall the Sun of righteousness arise with healing in his wings.',
+    reference: 'Malachi 4:2',
+    needs: ['healing', 'hope'],
+    reflection: [
+      'God offers hope and restoration to those who trust Him.',
+      'His promises remind us that difficult seasons do not last forever.',
+      'Hold on to Gods promises and continue trusting Him.'
+    ],
+  },
+  {
+    id: 'jeremiah-30-17',
+    translation: 'KJV',
+    text: 'For I will restore health unto thee, and I will heal thee of thy wounds, saith the LORD.',
+    reference: 'Jeremiah 30:17',
+    needs: ['healing', 'hope'],
+    reflection: [
+      'God promises restoration and care for His people.',
+      'His words remind us that healing and renewal are possible.',
+      'Ask God for restoration and the strength to keep moving forward.'
+    ],
+  },
+  {
+    id: 'psalm-30-2',
+    translation: 'KJV',
+    text: 'O LORD my God, I cried unto thee, and thou hast healed me.',
+    reference: 'Psalm 30:2',
+    needs: ['healing', 'faith'],
+    reflection: [
+      'David acknowledges God as the one who answered his cry.',
+      'Prayer gives us an opportunity to bring our needs before God.',
+      'Thank God for His care and ask Him for continued strength.'
+    ],
+  },
+  {
+    id: 'psalm-41-3',
+    translation: 'KJV',
+    text: 'The LORD will strengthen him upon the bed of languishing: thou wilt make all his bed in his sickness.',
+    reference: 'Psalm 41:3',
+    needs: ['healing', 'strength'],
+    reflection: [
+      'God shows compassion to those experiencing illness.',
+      'His care can bring comfort during difficult moments.',
+      'Pray for anyone who is unwell and offer them encouragement.'
+    ],
+  },
+  {
+    id: '3-john-1-2',
+    translation: 'KJV',
+    text: 'Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.',
+    reference: '3 John 1:2',
+    needs: ['healing', 'hope'],
+    reflection: [
+      'This verse expresses a desire for both physical and spiritual well-being.',
+      'God cares about our overall well-being.',
+      'Pray for health, spiritual growth and strength.'
+    ],
+  },
+  {
+    id: 'matthew-9-35',
+    translation: 'KJV',
+    text: 'And Jesus went about all the cities and villages, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every sickness and every disease among the people.',
+    reference: 'Matthew 9:35',
+    needs: ['healing', 'faith'],
+    reflection: [
+      'Jesus demonstrated compassion through His ministry of healing.',
+      'His actions remind us of Gods love for people who are suffering.',
+      'Follow Jesus example by showing compassion and supporting others.'
     ],
   },
 ];
