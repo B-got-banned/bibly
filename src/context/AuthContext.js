@@ -1,39 +1,102 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
-import { getItem, setItem, removeItem } from '../services/storage';
+import React, {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+} from 'react';
 
-// OWNER: Daniel.
-// For Monday this is a MOCK login: tapping "Continue with Google/Apple" just stores a fake user on the phone.
-// (Real Google/Apple sign-in needs a custom dev build + developer accounts — not realistic for us.)
-// STRETCH GOAL: swap signIn() for Firebase email/password auth. Screens won't need to change.
+import {
+  getItem,
+  setItem,
+  removeItem,
+} from '../services/storage';
+
+// OWNER: Daniel
+// MOCK authentication for Bibly.
 
 const AuthContext = createContext(null);
+
 const KEY = 'bibly:user';
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
+  // Load saved user when the app opens
   useEffect(() => {
-    getItem(KEY).then((saved) => {
-      setUser(saved);
-      setLoading(false);
-    });
+    const loadUser = async () => {
+      try {
+        const savedUser = await getItem(KEY);
+        setUser(savedUser || null);
+      } catch (error) {
+        console.error('Error loading user:', error);
+        setUser(null);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    loadUser();
   }, []);
 
-  // provider: 'google' | 'apple'
+  // Mock Google and Apple sign-in
   const signIn = async (provider) => {
-    const fake = { id: Date.now().toString(), name: 'Friend', provider };
-    await setItem(KEY, fake);
-    setUser(fake);
+    try {
+      if (provider !== 'google' && provider !== 'apple') {
+        throw new Error('Unsupported sign-in provider');
+      }
+
+      const newUser = {
+        id: Date.now().toString(),
+        name: 'Friend',
+        provider: provider,
+      };
+
+      await setItem(KEY, newUser);
+
+      setUser(newUser);
+
+      return newUser;
+    } catch (error) {
+      console.error('Sign-in error:', error);
+      throw error;
+    }
   };
 
+  // Sign out user
   const signOut = async () => {
-    await removeItem(KEY);
-    setUser(null);
+    try {
+      await removeItem(KEY);
+      setUser(null);
+    } catch (error) {
+      console.error('Sign-out error:', error);
+      throw error;
+    }
   };
 
-  return <AuthContext.Provider value={{ user, loading, signIn, signOut }}>{children}</AuthContext.Provider>;
+  return (
+    <AuthContext.Provider
+      value={{
+        user,
+        loading,
+        signIn,
+        signOut,
+      }}
+    >
+      {children}
+    </AuthContext.Provider>
+  );
 }
 
-// const { user, signIn, signOut } = useAuth();
-export const useAuth = () => useContext(AuthContext);
+// Custom authentication hook
+export const useAuth = () => {
+  const context = useContext(AuthContext);
+
+  if (!context) {
+    throw new Error(
+      'useAuth must be used inside AuthProvider'
+    );
+  }
+
+  return context;
+};
