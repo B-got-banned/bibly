@@ -3,6 +3,8 @@ import { View, Text, Pressable } from 'react-native';
 import Screen from '../components/Screen';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../theme/ThemeContext';
+import { Ionicons } from '@expo/vector-icons';
+import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 
 export default function SignInScreen() {
   const { signIn } = useAuth();
@@ -17,23 +19,24 @@ export default function SignInScreen() {
           width: 85,
           height: 85,
           borderRadius: 24,
-          backgroundColor: '#E8DDFE',
+          backgroundColor: colors.cardBg,
           justifyContent: 'center',
           alignItems: 'center',
           marginBottom: 25
         }}>
-          <Text style={{ fontSize: 42 }}>✨</Text>
+          <Ionicons name="sparkles-outline" size={42} color={colors.muted}/>
         </View>
 
         {/* App Name */}
-        <Text style={{
+        <View style={{flexDirection: 'row', alignItems: 'center', gap: 8}}>
+          <Text style={{
           fontSize: 34,
           fontWeight: 'bold',
           color: colors.text,
           marginBottom: 12
-        }}>
-          Bibly 🙏
-        </Text>
+        }}>Bibly</Text>
+          <MaterialCommunityIcons name="hands-pray" color={colors.text} size={34} style={{marginBottom: 10}}/>
+        </View>
 
         {/* Welcome Heading */}
         <Text style={{
