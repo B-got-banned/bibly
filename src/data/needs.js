@@ -4,6 +4,10 @@ export const NEEDS = [
   { id: 'strength', title: 'Strength', icon: 'barbell-outline' },
   { id: 'anxiety', title: 'Anxiety', icon: 'flower-outline' },
   { id: 'hope', title: 'Hope', icon: 'bulb-outline' },
+  { id: 'peace', title: 'Peace', icon: 'water-outline' },
+  { id: 'gratitude', title: 'Gratitude', icon: 'heart-outline' },
+  { id: 'wisdom', title: 'Wisdom', icon: 'book-outline' },
+  { id: 'healing', title: 'Healing', icon: 'sunny-outline' },
 ];
 
 // Used on the Notifications screen ("Focus areas")
