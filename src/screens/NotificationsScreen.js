@@ -60,10 +60,10 @@ export default function NotificationsScreen({ navigation }) {
   <Text style={{ color: colors.muted }}>Delivery Time</Text>
   <Pressable
     onPress={() => setPickerFor('morning')}
-    style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#F4F6F9', paddingVertical: 10, paddingHorizontal: 14, borderRadius: 10 }}
+    style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: colors.surface, paddingVertical: 10, paddingHorizontal: 14, borderRadius: 10 }}
   >
-    <Text style={{ color: '#111', marginRight: 8 }}>{formatTime(prefs.morning.hour, prefs.morning.minute)}</Text>
-    <Ionicons name="time-outline" size={16} color="#111" />
+    <Text style={{ color: colors.text, marginRight: 8 }}>{formatTime(prefs.morning.hour, prefs.morning.minute)}</Text>
+    <Ionicons name="time-outline" size={16} color={colors.text} />
   </Pressable>
 </View>
       <View style={{ flexDirection: 'row', alignItems: 'center' }}>
@@ -84,10 +84,10 @@ export default function NotificationsScreen({ navigation }) {
   <Text style={{ color: colors.muted }}>Delivery Time</Text>
   <Pressable
     onPress={() => setPickerFor('evening')}
-    style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: '#F4F6F9', paddingVertical: 10, paddingHorizontal: 14, borderRadius: 10 }}
+    style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: colors.surface, paddingVertical: 10, paddingHorizontal: 14, borderRadius: 10 }}
   >
-    <Text style={{ color: '#111', marginRight: 8 }}>{formatTime(prefs.evening.hour, prefs.evening.minute)}</Text>
-    <Ionicons name="time-outline" size={16} color="#111" />
+    <Text style={{ color: colors.text, marginRight: 8 }}>{formatTime(prefs.evening.hour, prefs.evening.minute)}</Text>
+    <Ionicons name="time-outline" size={16} color={colors.text} />
   </Pressable>
 </View>  
 <Text style={{ color: colors.muted, fontSize: 13, letterSpacing: 1, marginBottom: 8 }}>FOCUS AREAS</Text>
@@ -98,22 +98,22 @@ export default function NotificationsScreen({ navigation }) {
     <Pressable
       key={area.id}
       onPress={() => toggleFocus(area.id)}
-      style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 16, borderBottomWidth: 1, borderBottomColor: '#EEF0F3' }}
+      style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 16, borderBottomWidth: 1, borderBottomColor: colors.border }}
     >
       <Text style={{ color: colors.text, fontSize: 18 }}>{area.label}</Text>
       {selected ? (
         <Ionicons name="checkmark" size={22} color={colors.text} />
       ) : (
-        <View style={{ width: 22, height: 22, borderRadius: 11, borderWidth: 1, borderColor: '#D5D9E0' }} />
+        <View style={{ width: 22, height: 22, borderRadius: 11, borderWidth: 1, borderColor: colors.border }} />
       )}
     </Pressable>
   );
 })}
        <Pressable
   onPress={save}
-  style={{ backgroundColor: '#000', borderRadius: 16, paddingVertical: 18, alignItems: 'center', marginTop: 24, marginBottom: 12 }}
+  style={{ backgroundColor: colors.button, borderRadius: 16, paddingVertical: 18, alignItems: 'center', marginTop: 24, marginBottom: 12 }}
 >
-  <Text style={{ color: '#fff', fontWeight: '700', fontSize: 15, letterSpacing: 1.5 }}>SAVE PREFERENCES</Text>
+  <Text style={{ color: colors.buttonText, fontWeight: '700', fontSize: 15, letterSpacing: 1.5 }}>SAVE PREFERENCES</Text>
 </Pressable>
       </ScrollView>
       <TimePickerModal
