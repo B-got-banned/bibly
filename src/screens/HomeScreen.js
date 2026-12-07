@@ -15,26 +15,18 @@ export default function HomeScreen({ navigation }) {
     navigation.navigate('Reflect', { verseId: verse.id });
   }
 
-  function openSettings() {
-    navigation.navigate('Settings');
-  }
+  // function openSettings() {
+  //   navigation.navigate('Settings');
+  // }
 
   return (
     <Screen>
       {/* Header: dark mode shows sparkle + "BIBLY", light mode shows menu + "SPIRITUAL" + profile */}
-      {isDark ? (
         <View style={styles.header}>
           <Ionicons name="sparkles-outline" size={24} color={colors.muted} />
           <Text style={[styles.headerTitle, { color: colors.muted }]}>BIBLY</Text>
           <View style={{ width: 24 }} />
         </View>
-      ) : (
-        <View style={styles.header}>
-          <Ionicons name="sparkles-outline" size={24} color={colors.muted} />
-          <Text style={[styles.headerTitle, { color: colors.muted }]}>BIBLY</Text>
-          <View style={{ width: 24 }} />
-        </View>
-      )}
 
       <View style={styles.body}>
         {/* top vertical line (light mode only) */}
