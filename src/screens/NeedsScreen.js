@@ -10,9 +10,7 @@ import { NEEDS } from '../data/needs';
 import { getDailyVerse } from '../data/verses';
 
 // OWNER: Kobi — design: docs/design/5bibly_needs.png (light) & 6bibly_needs_d.png (dark)
-// TODO: top bar (back arrow, "Needs", search icon), big "Needs" title + "FIND GUIDANCE FOR YOUR HEART."
-//       subtitle, then the list (NeedRow) and the DailyReflectionCard at the bottom.
-//       Bonus: make the search icon filter the list.
+
 export default function NeedsScreen({ navigation }) {
   const { colors } = useTheme();
   const verse = getDailyVerse();
