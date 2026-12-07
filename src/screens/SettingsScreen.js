@@ -28,9 +28,9 @@ export default function SettingsScreen({ navigation }) {
       </Pressable>
       <View style={[row, { flexDirection: 'row', justifyContent: 'space-between' }]}>
         <Ionicons 
-        name={isDark ? 'moon' : 'sunny'} 
+        name={isDark ? 'sunny' : 'moon'} 
         size={24} color={colors.text}/>
-        <Text style={{ color: colors.text, fontSize: 18, flex: 1  }}>Dark mode</Text>
+        <Text style={{ color: colors.text, fontSize: 18, flex: 1 }}>{isDark ? 'Light mode' : 'Dark mode'}</Text>
         <Switch value={isDark} onValueChange={toggleTheme} />
       </View>
       <Pressable style={row} onPress={signOut}>
