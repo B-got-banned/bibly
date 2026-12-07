@@ -30,13 +30,9 @@ export default function HomeScreen({ navigation }) {
         </View>
       ) : (
         <View style={styles.header}>
-          <TouchableOpacity onPress={openSettings}>
-            <Ionicons name="menu-outline" size={28} color={colors.text} />
-          </TouchableOpacity>
-          <Text style={[styles.headerTitle, { color: colors.text }]}>BIBLY</Text>
-          <TouchableOpacity onPress={openSettings}>
-            <Ionicons name="person-circle-outline" size={28} color={colors.text} />
-          </TouchableOpacity>
+          <Ionicons name="sparkles-outline" size={24} color={colors.muted} />
+          <Text style={[styles.headerTitle, { color: colors.muted }]}>BIBLY</Text>
+          <View style={{ width: 24 }} />
         </View>
       )}
 
