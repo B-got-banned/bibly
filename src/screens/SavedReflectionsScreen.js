@@ -38,14 +38,7 @@ export default function SavedReflectionsScreen({ navigation }) {
 
   return (
     <Screen>
-      <Pressable
-        accessibilityRole="button"
-        onPress={() => navigation.goBack()}
-        style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 12 }}
-      >
-        <Ionicons name="chevron-back" size={20} color={colors.text} />
-        <Text style={{ color: colors.text, fontFamily: fonts.bodyMedium, marginLeft: 4 }}>Back</Text>
-      </Pressable>
+        <Ionicons name="arrow-back" size={24} color={colors.text} onPress={() => navigation.goBack()} style={{ marginTop: 16 }}/>
       <Text style={{ color: colors.text, fontFamily: fonts.headingBold, fontSize: 32, marginVertical: 16 }}>
         My Reflections
       </Text>
